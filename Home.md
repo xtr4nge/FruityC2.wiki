@@ -1,0 +1,1 @@
+Tutorials: https://github.com/xtr4nge/FruityC2-Client/wiki
